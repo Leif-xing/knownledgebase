@@ -1,0 +1,60 @@
+# Python 产生的缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+.venv/
+env/
+ENV/
+
+# 环境变量及敏感配置
+.env
+.env.*
+!.env.example
+
+# 数据库与本地中间文件
+data.ms/
+
+# 日志文件
+*.log
+
+# IDE 与操作系统产生的无关文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# 依赖或构建包
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 单元测试与覆盖率报告
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+# 类型检查相关
+.mypy_cache/
+.pytest_cache/
